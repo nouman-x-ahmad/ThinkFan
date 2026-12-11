@@ -1,0 +1,11 @@
+# Normalize all text files to LF in the repository and on checkout.
+# This stops Git's "LF will be replaced by CRLF" warnings on Windows.
+* text=auto eol=lf
+
+# Binary assets: never apply line-ending conversion or text diffs.
+*.exe binary
+*.bin binary
+*.ico binary
+*.png binary
+*.jpg binary
+*.gif binary
