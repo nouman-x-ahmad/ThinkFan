@@ -12,6 +12,18 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/nouman-x-ahmad/ThinkFan/releases/latest/download/ThinkFan.exe">
+    <img src="https://img.shields.io/badge/Download-ThinkFan.exe-1f6feb?style=for-the-badge&logo=windows&logoColor=white" alt="Download ThinkFan.exe">
+  </a>
+  &nbsp;
+  <a href="https://github.com/nouman-x-ahmad/ThinkFan/releases/latest">
+    <img src="https://img.shields.io/badge/All%20releases-latest-30363d?style=for-the-badge&logo=github&logoColor=white" alt="All releases">
+  </a>
+</p>
+
+<p align="center"><sub>One file, no installer — download and run. Asks for admin (UAC) because hardware access needs it.</sub></p>
+
+<p align="center">
   Fan control for Lenovo ThinkPads on Windows — <b>Auto</b>, <b>Smart curve</b>, <b>Manual levels 1–7</b>,
   <b>Full speed</b> and <b>Fan off</b>, with live temperatures, RPM, a history graph, and automatic driver
   detection and setup.
