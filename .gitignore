@@ -1,0 +1,29 @@
+# Build output (produced by build.ps1)
+/ThinkFan.exe
+/COPYING.LGPL-2.1.txt
+assets/ThinkFan.ico
+
+# .NET / C# build artifacts
+bin/
+obj/
+*.dll
+*.pdb
+*.exe
+!assets/PawnIO_setup.exe
+*.cache
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.user
+*.suo
+*.userprefs
+
+# Windows cruft
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Editor
+*.swp
+*~
