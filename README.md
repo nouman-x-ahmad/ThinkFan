@@ -3,25 +3,23 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D6?logo=windows&logoColor=white" alt="Windows 10 | 11">
-  <img src="https://img.shields.io/badge/.NET%20Framework-4.x-512BD4?logo=dotnet&logoColor=white" alt=".NET Framework 4.x">
-  <img src="https://img.shields.io/badge/C%23-5.0-239120?logo=csharp&logoColor=white" alt="C# 5.0">
-  <img src="https://img.shields.io/badge/driver-PawnIO%20(signed)-35e0c8" alt="PawnIO driver">
-  <img src="https://img.shields.io/badge/single%20exe-~3.5%20MB-1f6feb" alt="Single exe ~3.5 MB">
-  <img src="https://img.shields.io/badge/installer-none-success" alt="No installer">
+  <a href="https://github.com/nouman-x-ahmad/ThinkFan/releases/latest"><img src="https://img.shields.io/github/v/release/nouman-x-ahmad/ThinkFan?style=flat-square&label=latest&color=1f6feb" alt="Latest release"></a>
+  <a href="https://github.com/nouman-x-ahmad/ThinkFan/releases"><img src="https://img.shields.io/github/downloads/nouman-x-ahmad/ThinkFan/total?style=flat-square&label=downloads&color=35b37e" alt="Total downloads"></a>
+  <img src="https://img.shields.io/github/release-date/nouman-x-ahmad/ThinkFan?style=flat-square&label=released&color=8957e5" alt="Release date">
+  <a href="https://github.com/nouman-x-ahmad/ThinkFan/stargazers"><img src="https://img.shields.io/github/stars/nouman-x-ahmad/ThinkFan?style=flat-square&color=f0b429" alt="Stars"></a>
+  <img src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows 10 | 11">
+  <img src="https://img.shields.io/badge/.NET%20Framework-4.x-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET Framework 4.x">
 </p>
 
 <p align="center">
   <a href="https://github.com/nouman-x-ahmad/ThinkFan/releases/latest/download/ThinkFan.exe">
-    <img src="https://img.shields.io/badge/Download-ThinkFan.exe-1f6feb?style=for-the-badge&logo=windows&logoColor=white" alt="Download ThinkFan.exe">
-  </a>
-  &nbsp;
-  <a href="https://github.com/nouman-x-ahmad/ThinkFan/releases/latest">
-    <img src="https://img.shields.io/badge/All%20releases-latest-30363d?style=for-the-badge&logo=github&logoColor=white" alt="All releases">
+    <img src="https://img.shields.io/badge/Download%20for%20Windows-ThinkFan.exe-1f6feb?style=for-the-badge&logo=windows&logoColor=white&labelColor=16202a" alt="Download ThinkFan.exe for Windows" height="46">
   </a>
 </p>
 
-<p align="center"><sub>One file, no installer — download and run. Asks for admin (UAC) because hardware access needs it.</sub></p>
+<p align="center">
+  <sub>Latest <b>v1.0.0</b> &nbsp;·&nbsp; ~3.47 MB &nbsp;·&nbsp; single portable <code>.exe</code>, no installer &nbsp;·&nbsp; SHA-256 verified &nbsp;·&nbsp; asks for admin (UAC) &nbsp;·&nbsp; <a href="https://github.com/nouman-x-ahmad/ThinkFan/releases">all releases</a></sub>
+</p>
 
 <p align="center">
   Fan control for Lenovo ThinkPads on Windows — <b>Auto</b>, <b>Smart curve</b>, <b>Manual levels 1–7</b>,
@@ -59,9 +57,9 @@ real fan speed. The app icon is drawn by `src/AppIcon.cs`; `build.ps1` renders `
 Idle decoration (spinning logo, ticker, pulsing lamps) only runs while the window is in front. **Settings > Calm
 mode** turns it off entirely.
 
-## 🚀 First run (one click)
+## 🚀 Download & first run
 
-1. Run `ThinkFan.exe`. It asks for administrator rights (UAC) because hardware access needs them.
+1. **[Download `ThinkFan.exe`](https://github.com/nouman-x-ahmad/ThinkFan/releases/latest/download/ThinkFan.exe)** (~3.47 MB, no installer) and run it. It asks for administrator rights (UAC) because hardware access needs them.
 2. It scans the PC for a usable driver. If none is found it offers to install **PawnIO** from the installer built
    into the exe. Click Yes. Nothing is downloaded.
 3. It connects, runs a self-test (the CPU sensor must give a plausible, stable reading before anything is
