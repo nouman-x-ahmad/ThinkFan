@@ -29,6 +29,14 @@
 
 > Rebuild any time with `powershell -File build.ps1`.
 
+## 📸 The app
+
+<p align="center">
+  <img src=".github/demo.svg" width="860" alt="ThinkFan Control, Driver and Settings pages">
+</p>
+
+<p align="center"><i>Cycling through the Control, Driver and Settings pages (captured in simulation mode).</i></p>
+
 ## 🎛️ Look and feel
 
 A 2001-style hardware panel with a modern twist: brushed-metal chassis, bevelled keys that sink when pressed, an
